@@ -1,0 +1,30 @@
+# MATLAB / MCmatlab
+*.mex*
+*.o
+*.obj
+*.asv
+*.m~
+slprj/
+codegen/
+mexopts.txt
+
+# Simulation outputs
+*.mat
+data/*.mat
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# HPC job outputs
+*.out
+*.err
+lsf.*
